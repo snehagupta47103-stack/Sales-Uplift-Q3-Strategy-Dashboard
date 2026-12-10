@@ -4,7 +4,8 @@
 
 **An end-to-end analytics project using SQL, Excel and Power BI to support the Q3 sales strategy of a multi-region retail business.**
 
-![Sales Uplift Q3 Strategy Dashboard](<img width="1201" height="673" alt="Screenshot 2026-12-09 211406" src="https://github.com/user-attachments/assets/5a52e3f2-ddce-4af1-894c-83556c67027a" />)
+![Sales Uplift Q3 Strategy Dashboard]
+(<img width="1201" height="673" alt="Screenshot 2026-12-09 211406" src="https://github.com/user-attachments/assets/5a52e3f2-ddce-4af1-894c-83556c67027a" />)
 
 </div>
 
