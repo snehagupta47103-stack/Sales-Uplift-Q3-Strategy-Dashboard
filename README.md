@@ -24,7 +24,8 @@
 9. [Key Insights](#-key-insights)
 10. [Recommendations](#-recommendations)
 11. [How to Run](#-how-to-run)
-12. [Author](#-author)
+12. [Acknowledgements](#-acknowledgements)
+13. [Author](#-author)
 
 ---
 
@@ -277,6 +278,16 @@ IGNORE 1 LINES;
 1. Open `Power BI/Sales_Uplift_Q3_Strategy_Dashboard.pbix` in Power BI Desktop.
 2. If Power BI cannot find the data, go to **Transform data → Data source settings** and point it to your local `RetailTransactions.csv`.
 3. Use the slicers in the sidebar and at the top to explore the dashboard.
+
+---
+
+## 🙏 Acknowledgements
+
+- **Practical exam brief (Set A):** for the business scenario, the dataset structure and the analysis goals that shaped this project.
+- **Mentors and instructors:** for the guidance and training in SQL, Excel and Power BI that made this work possible.
+- **Tool communities:** thanks to the MySQL, Microsoft Excel and Power BI communities, whose documentation and forums helped solve technical challenges along the way.
+- **Dataset note:** the 200,000-row dataset used here is synthetically generated for learning purposes and does not represent any real company.
+- **AI assistance:** parts of the dataset generation, query review and documentation were prepared with the help of an AI assistant (Claude by Anthropic) and then verified by the author.
 
 ---
 
